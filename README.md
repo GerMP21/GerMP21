@@ -82,6 +82,49 @@ It's the same habit behind my audio plugins, where every design document starts 
 
 </details>
 
+<a><img src="assets/card-03-02.svg?v=36df9d25" alt="Opencode-Hyperflow My own tool for working this way: an OpenCode 2 plugin that turns a PRD into a gated, auditable engineering workflow. The host&#x27;s model orchestrates while deterministic TypeScript tools do the work, and every artifact is plain text committed to the repository under .hyperflow/. Version 1.0.0-rc: final testing, release pending. What it adds to OpenCode 21 /hf-* commands, each checking its preconditions in code before the model runs. The set stays at 21: new features extend commands instead of adding more. 16 agents, from the conductor, spec architect and planner to the build engineer, review sentinel, security auditor, fuzz smith, ablation analyst and release guardian. Each gets a model from one of four presets (OpenCode Go, OpenAI, free or none), and your own overrides survive reinstalls. 43 deterministic tools in one registry, and 37 skills: 34 playbooks plus 3 extensions. From spec to release A PRD or freeform text becomes atomic specs, open questions and decisions with traceable IDs (SPEC-0001, Q-0001, DEC-0001). Planning waits until every question is resolved. Stack-aware plans mapped to every confirmed spec, versioned re-planning with a comparison against the previous plan, and an atomic, dependency-aware task graph rendered as a diagram. Test tooling chosen from the project&#x27;s own conventions across 14 stacks, from TypeScript, Python and Go to Rust, Java, .NET, Ruby, PHP and C/C++. Test-first implementation: a task&#x27;s test has to be seen failing before code is written, and repairs stop after three attempts. /hf-loop advances one task, runs tasks one after another with an optional cap, or runs several in parallel, each in its own host session. Regression-first bugfixes, with a failing test before any fix, and behavior-preserving refactors, with characterization tests first and behavior drift checked afterwards. Multi-repository workspaces: one project and one task graph across repositories, with every gate attributed to the repository that produced it. Quality gates 16 gates run during /hf-verify: stack known, atomic specs and tasks, questions resolved, plan approved, tests exist and pass, typecheck, lint, coverage (80% target), BDD, a fuzz smoke test, ablation (proof that the tests catch a removed behavior), security review, and spec drift and refactor drift at zero. An optional browser end-to-end gate joins them. A gate that cannot run says setup-required, which is not a failure. Safety A 21-phase workflow kernel is the only thing that changes the phase, and it refuses illegal transitions. A command that cannot proceed reports why and changes nothing. Reading is free. Edits, shell commands, installs, deletions, migrations and commits ask first, through ten approval kinds recorded in .hyperflow/state.json that survive restarts. Deploying is denied in every phase. /hf-ship writes CI configuration, release notes, a rollback plan and migration and observability checklists, and leaves publishing, tagging and deploying as instructions behind your approval. Around the work /hf-status for the phase, blockers and open questions, /hf-review for a review built from recorded evidence, and /hf-handoff for a compact handoff that a later session continues from. A local telemetry report on speed, quality, token use and adoption, which opens offline. npx opencode-hyperflow doctor shows each agent&#x27;s model and where it came from, and the installer never overwrites a file without a backup." width="100%"></a>
+
+<details>
+<summary><sub>show as text</sub></summary>
+
+**Opencode-Hyperflow**
+
+My own tool for working this way: an OpenCode 2 plugin that turns a PRD into a gated, auditable engineering workflow. The host's model orchestrates while deterministic TypeScript tools do the work, and every artifact is plain text committed to the repository under `.hyperflow/`. Version 1.0.0-rc: final testing, release pending.
+
+**What it adds to OpenCode**
+
+- 21 `/hf-*` commands, each checking its preconditions in code before the model runs. The set stays at 21: new features extend commands instead of adding more.
+- 16 agents, from the conductor, spec architect and planner to the build engineer, review sentinel, security auditor, fuzz smith, ablation analyst and release guardian. Each gets a model from one of four presets (OpenCode Go, OpenAI, free or none), and your own overrides survive reinstalls.
+- 43 deterministic tools in one registry, and 37 skills: 34 playbooks plus 3 extensions.
+
+**From spec to release**
+
+- A PRD or freeform text becomes atomic specs, open questions and decisions with traceable IDs (SPEC-0001, Q-0001, DEC-0001). Planning waits until every question is resolved.
+- Stack-aware plans mapped to every confirmed spec, versioned re-planning with a comparison against the previous plan, and an atomic, dependency-aware task graph rendered as a diagram.
+- Test tooling chosen from the project's own conventions across 14 stacks, from TypeScript, Python and Go to Rust, Java, .NET, Ruby, PHP and C/C++.
+- Test-first implementation: a task's test has to be seen failing before code is written, and repairs stop after three attempts.
+- `/hf-loop` advances one task, runs tasks one after another with an optional cap, or runs several in parallel, each in its own host session.
+- Regression-first bugfixes, with a failing test before any fix, and behavior-preserving refactors, with characterization tests first and behavior drift checked afterwards.
+- Multi-repository workspaces: one project and one task graph across repositories, with every gate attributed to the repository that produced it.
+
+**Quality gates**
+
+- 16 gates run during `/hf-verify`: stack known, atomic specs and tasks, questions resolved, plan approved, tests exist and pass, typecheck, lint, coverage (80% target), BDD, a fuzz smoke test, ablation (proof that the tests catch a removed behavior), security review, and spec drift and refactor drift at zero. An optional browser end-to-end gate joins them. A gate that cannot run says setup-required, which is not a failure.
+
+**Safety**
+
+- A 21-phase workflow kernel is the only thing that changes the phase, and it refuses illegal transitions. A command that cannot proceed reports why and changes nothing.
+- Reading is free. Edits, shell commands, installs, deletions, migrations and commits ask first, through ten approval kinds recorded in `.hyperflow/state.json` that survive restarts.
+- Deploying is denied in every phase. `/hf-ship` writes CI configuration, release notes, a rollback plan and migration and observability checklists, and leaves publishing, tagging and deploying as instructions behind your approval.
+
+**Around the work**
+
+- `/hf-status` for the phase, blockers and open questions, `/hf-review` for a review built from recorded evidence, and `/hf-handoff` for a compact handoff that a later session continues from.
+- A local telemetry report on speed, quality, token use and adoption, which opens offline.
+- `npx opencode-hyperflow doctor` shows each agent's model and where it came from, and the installer never overwrites a file without a backup.
+
+</details>
+
 <a><img src="assets/s04.svg?v=a59cecdb" alt="04 — stack" width="100%"></a>
 
 <a><img src="assets/stack.svg?v=443c5703" alt="Stack — LANGUAGES: Python · Rust · TypeScript · JavaScript · PHP · HTML · CSS; FRONTEND: htmx · SvelteKit · React · Tailwind CSS; MOBILE: React Native · Expo; BACKEND: FastAPI · NestJS · Express · GraphQL · REST · Zitadel; DATA: PostgreSQL · MySQL · MariaDB · MongoDB · Neo4j; SCRAPING: Playwright · Patchright · Scrapy · Selenium · Browser Use; AI / ML: LangChain · LangGraph · NumPy · pandas · scikit-learn; more: TensorFlow · Claude · Gemini · OpenAI; AUDIO: Rust · nih-plug · egui · CLAP · VST3; WORKFLOW: OpenSpec · agent-skills · Claude Code · OpenCode; TOOLS: Linux · GNU · Docker · Neovim" width="100%"></a>

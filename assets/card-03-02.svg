@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1283" role="img" aria-labelledby="t">
+<title id="t">Opencode-Hyperflow My own tool for working this way: an OpenCode 2 plugin that turns a PRD into a gated, auditable engineering workflow. The host's model orchestrates while deterministic TypeScript tools do the work, and every artifact is plain text committed to the repository under .hyperflow/. Version 1.0.0-rc: final testing, release pending. What it adds to OpenCode 21 /hf-* commands, each checking its preconditions in code before the model runs. The set stays at 21: new features extend commands instead of adding more. 16 agents, from the conductor, spec architect and planner to the build engineer, review sentinel, security auditor, fuzz smith, ablation analyst and release guardian. Each gets a model from one of four presets (OpenCode Go, OpenAI, free or none), and your own overrides survive reinstalls. 43 deterministic tools in one registry, and 37 skills: 34 playbooks plus 3 extensions. From spec to release A PRD or freeform text becomes atomic specs, open questions and decisions with traceable IDs (SPEC-0001, Q-0001, DEC-0001). Planning waits until every question is resolved. Stack-aware plans mapped to every confirmed spec, versioned re-planning with a comparison against the previous plan, and an atomic, dependency-aware task graph rendered as a diagram. Test tooling chosen from the project's own conventions across 14 stacks, from TypeScript, Python and Go to Rust, Java, .NET, Ruby, PHP and C/C++. Test-first implementation: a task's test has to be seen failing before code is written, and repairs stop after three attempts. /hf-loop advances one task, runs tasks one after another with an optional cap, or runs several in parallel, each in its own host session. Regression-first bugfixes, with a failing test before any fix, and behavior-preserving refactors, with characterization tests first and behavior drift checked afterwards. Multi-repository workspaces: one project and one task graph across repositories, with every gate attributed to the repository that produced it. Quality gates 16 gates run during /hf-verify: stack known, atomic specs and tasks, questions resolved, plan approved, tests exist and pass, typecheck, lint, coverage (80% target), BDD, a fuzz smoke test, ablation (proof that the tests catch a removed behavior), security review, and spec drift and refactor drift at zero. An optional browser end-to-end gate joins them. A gate that cannot run says setup-required, which is not a failure. Safety A 21-phase workflow kernel is the only thing that changes the phase, and it refuses illegal transitions. A command that cannot proceed reports why and changes nothing. Reading is free. Edits, shell commands, installs, deletions, migrations and commits ask first, through ten approval kinds recorded in .hyperflow/state.json that survive restarts. Deploying is denied in every phase. /hf-ship writes CI configuration, release notes, a rollback plan and migration and observability checklists, and leaves publishing, tagging and deploying as instructions behind your approval. Around the work /hf-status for the phase, blockers and open questions, /hf-review for a review built from recorded evidence, and /hf-handoff for a compact handoff that a later session continues from. A local telemetry report on speed, quality, token use and adoption, which opens offline. npx opencode-hyperflow doctor shows each agent's model and where it came from, and the installer never overwrites a file without a backup.</title>
+
+<style>
+  :root { --ink:#1b1b1b; --muted:#6b6b6b; --dim:#9a9a9a; --rule:#cfcfcf; --accent:#b5561a; --link:#3d59a1; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e6e6e6; --muted:#9a9a9a; --dim:#6f6f6f; --rule:#3a3a3a; --accent:#ff9e64; --link:#7aa2f7; }
+  }
+  .mono { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+  .ink { fill: var(--ink); } .muted { fill: var(--muted); } .dim { fill: var(--dim); } .accent { fill: var(--accent); } .link { fill: var(--link); }
+  .rule { stroke: var(--rule); stroke-width: 1; }
+  .draw { stroke-dasharray: 1000; stroke-dashoffset: 1000; animation: draw 1.4s cubic-bezier(.6,0,.2,1) forwards; }
+  .rise { opacity: 0; animation: rise .9s cubic-bezier(.2,.7,.2,1) forwards; }
+  .fade { opacity: 0; animation: fade .7s ease forwards; }
+  .blink { animation: blink 1.1s steps(1) infinite; }
+  .d1 { animation-delay: .2s; } .d2 { animation-delay: .5s; } .d3 { animation-delay: .9s; }
+  .d4 { animation-delay: 1.2s; } .d5 { animation-delay: 1.5s; } .d6 { animation-delay: 1.8s; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+  @keyframes fade { to { opacity: 1; } }
+  @keyframes blink { 50% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) {
+    .draw { animation: none; stroke-dashoffset: 0; }
+    .rise, .fade { animation: none; opacity: 1; }
+    .blink { animation: none; }
+  }
+</style>
+<g class="fade d1">
+<text x="48" y="22" font-size="12" letter-spacing="4" class="mono accent ">OPENCODE-HYPERFLOW</text>
+<line x1="48" y1="34" x2="952" y2="34" class="rule"/>
+<text x="48.0" y="60" font-size="14.5" class="mono ink">My own tool for working this way: an OpenCode 2 plugin that turns a PRD into a gated, auditable</text>
+<text x="48.0" y="83" font-size="14.5" class="mono ink">engineering workflow. The host's model orchestrates while deterministic TypeScript tools do the</text>
+<text x="48.0" y="106" font-size="14.5" class="mono ink">work, and every artifact is plain text committed to the repository under <tspan class="accent">.hyperflow/</tspan>. Version</text>
+<text x="48.0" y="129" font-size="14.5" class="mono ink">1.0.0-rc: final testing, release pending.</text>
+<text x="48" y="172" font-size="11" letter-spacing="3.5" class="mono dim ">WHAT IT ADDS TO OPENCODE</text>
+<text x="48" y="198" font-size="14.5" class="mono accent ">▸</text>
+<text x="74.2" y="198" font-size="14.5" class="mono ink">21 <tspan class="accent">/hf-*</tspan> commands, each checking its preconditions in code before the model runs. The set stays</text>
+<text x="74.2" y="221" font-size="14.5" class="mono ink">at 21: new features extend commands instead of adding more.</text>
+<text x="48" y="250" font-size="14.5" class="mono accent ">▸</text>
+<text x="74.2" y="250" font-size="14.5" class="mono ink">16 agents, from the conductor, spec architect and planner to the build engineer, review sentinel,</text>
+<text x="74.2" y="273" font-size="14.5" class="mono ink">security auditor, fuzz smith, ablation analyst and release guardian. Each gets a model from one</text>
+<text x="74.2" y="296" font-size="14.5" class="mono ink">of four presets (OpenCode Go, OpenAI, free or none), and your own overrides survive reinstalls.</text>
+<text x="48" y="325" font-size="14.5" class="mono accent ">▸</text>
+<text x="74.2" y="325" font-size="14.5" class="mono ink">43 deterministic tools in one registry, and 37 skills: 34 playbooks plus 3 extensions.</text>
+<text x="48" y="362" font-size="11" letter-spacing="3.5" class="mono dim ">FROM SPEC TO RELEASE</text>
+<text x="48" y="388" font-size="14.5" class="mono accent ">▸</text>
+<text x="74.2" y="388" font-size="14.5" class="mono ink">A PRD or freeform text becomes atomic specs, open questions and decisions with traceable IDs</text>
+<text x="74.2" y="411" font-size="14.5" class="mono ink">(SPEC-0001, Q-0001, DEC-0001). Planning waits until every question is resolved.</text>
+<text x="48" y="440" font-size="14.5" class="mono accent ">▸</text>
+<text x="74.2" y="440" font-size="14.5" class="mono ink">Stack-aware plans mapped to every confirmed spec, versioned re-planning with a comparison against</text>
+<text x="74.2" y="463" font-size="14.5" class="mono ink">the previous plan, and an atomic, dependency-aware task graph rendered as a diagram.</text>
+<text x="48" y="492" font-size="14.5" class="mono accent ">▸</text>
+<text x="74.2" y="492" font-size="14.5" class="mono ink">Test tooling chosen from the project's own conventions across 14 stacks, from TypeScript, Python</text>
+<text x="74.2" y="515" font-size="14.5" class="mono ink">and Go to Rust, Java, .NET, Ruby, PHP and C/C++.</text>
+<text x="48" y="544" font-size="14.5" class="mono accent ">▸</text>
+<text x="74.2" y="544" font-size="14.5" class="mono ink">Test-first implementation: a task's test has to be seen failing before code is written, and</text>
+<text x="74.2" y="567" font-size="14.5" class="mono ink">repairs stop after three attempts.</text>
+<text x="48" y="596" font-size="14.5" class="mono accent ">▸</text>
+<text x="74.2" y="596" font-size="14.5" class="mono ink"><tspan class="accent">/hf-loop</tspan> advances one task, runs tasks one after another with an optional cap, or runs several in</text>
+<text x="74.2" y="619" font-size="14.5" class="mono ink">parallel, each in its own host session.</text>
+<text x="48" y="648" font-size="14.5" class="mono accent ">▸</text>
+<text x="74.2" y="648" font-size="14.5" class="mono ink">Regression-first bugfixes, with a failing test before any fix, and behavior-preserving refactors,</text>
+<text x="74.2" y="671" font-size="14.5" class="mono ink">with characterization tests first and behavior drift checked afterwards.</text>
+<text x="48" y="700" font-size="14.5" class="mono accent ">▸</text>
+<text x="74.2" y="700" font-size="14.5" class="mono ink">Multi-repository workspaces: one project and one task graph across repositories, with every gate</text>
+<text x="74.2" y="723" font-size="14.5" class="mono ink">attributed to the repository that produced it.</text>
+<text x="48" y="760" font-size="11" letter-spacing="3.5" class="mono dim ">QUALITY GATES</text>
+<text x="48" y="786" font-size="14.5" class="mono accent ">▸</text>
+<text x="74.2" y="786" font-size="14.5" class="mono ink">16 gates run during <tspan class="accent">/hf-verify</tspan>: stack known, atomic specs and tasks, questions resolved, plan</text>
+<text x="74.2" y="809" font-size="14.5" class="mono ink">approved, tests exist and pass, typecheck, lint, coverage (80% target), BDD, a fuzz smoke test,</text>
+<text x="74.2" y="832" font-size="14.5" class="mono ink">ablation (proof that the tests catch a removed behavior), security review, and spec drift and</text>
+<text x="74.2" y="855" font-size="14.5" class="mono ink">refactor drift at zero. An optional browser end-to-end gate joins them. A gate that cannot run</text>
+<text x="74.2" y="878" font-size="14.5" class="mono ink">says setup-required, which is not a failure.</text>
+<text x="48" y="915" font-size="11" letter-spacing="3.5" class="mono dim ">SAFETY</text>
+<text x="48" y="941" font-size="14.5" class="mono accent ">▸</text>
+<text x="74.2" y="941" font-size="14.5" class="mono ink">A 21-phase workflow kernel is the only thing that changes the phase, and it refuses illegal</text>
+<text x="74.2" y="964" font-size="14.5" class="mono ink">transitions. A command that cannot proceed reports why and changes nothing.</text>
+<text x="48" y="993" font-size="14.5" class="mono accent ">▸</text>
+<text x="74.2" y="993" font-size="14.5" class="mono ink">Reading is free. Edits, shell commands, installs, deletions, migrations and commits ask first,</text>
+<text x="74.2" y="1016" font-size="14.5" class="mono ink">through ten approval kinds recorded in <tspan class="accent">.hyperflow/state.json</tspan> that survive restarts.</text>
+<text x="48" y="1045" font-size="14.5" class="mono accent ">▸</text>
+<text x="74.2" y="1045" font-size="14.5" class="mono ink">Deploying is denied in every phase. <tspan class="accent">/hf-ship</tspan> writes CI configuration, release notes, a rollback</text>
+<text x="74.2" y="1068" font-size="14.5" class="mono ink">plan and migration and observability checklists, and leaves publishing, tagging and deploying as</text>
+<text x="74.2" y="1091" font-size="14.5" class="mono ink">instructions behind your approval.</text>
+<text x="48" y="1128" font-size="11" letter-spacing="3.5" class="mono dim ">AROUND THE WORK</text>
+<text x="48" y="1154" font-size="14.5" class="mono accent ">▸</text>
+<text x="74.2" y="1154" font-size="14.5" class="mono ink"><tspan class="accent">/hf-status</tspan> for the phase, blockers and open questions, <tspan class="accent">/hf-review</tspan> for a review built from</text>
+<text x="74.2" y="1177" font-size="14.5" class="mono ink">recorded evidence, and <tspan class="accent">/hf-handoff</tspan> for a compact handoff that a later session continues from.</text>
+<text x="48" y="1206" font-size="14.5" class="mono accent ">▸</text>
+<text x="74.2" y="1206" font-size="14.5" class="mono ink">A local telemetry report on speed, quality, token use and adoption, which opens offline.</text>
+<text x="48" y="1235" font-size="14.5" class="mono accent ">▸</text>
+<text x="74.2" y="1235" font-size="14.5" class="mono ink"><tspan class="accent">npx</tspan><tspan class="accent"> </tspan><tspan class="accent">opencode-hyperflow</tspan><tspan class="accent"> </tspan><tspan class="accent">doctor</tspan> shows each agent's model and where it came from, and the installer</text>
+<text x="74.2" y="1258" font-size="14.5" class="mono ink">never overwrites a file without a backup.</text>
+</g>
+</svg>
