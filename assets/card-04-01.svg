@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 241" role="img" aria-labelledby="t">
-<title id="t">Opencode-Hyperflow An OpenCode plugin that runs development from product spec to release as a state machine with quality gates. The LLM orchestrates while deterministic TypeScript tools do the work: planning waits until every open question is resolved, implementation is test-first, and shipping requires lint, tests, coverage, security scanning and fuzzing. It won't install, delete, commit or deploy anything without your approval. Status: v0.1.0 MVP: 11 agents, 21 commands, 16 skills and 37 tools, with 113 tests passing. License: MIT.</title>
+<title id="t">Programming languages Python is the language I know best. I've used it professionally, and it's the home of my favorite area: machine learning. Rust is the one that excites me most right now. It's as fast as C, and its borrow checker makes code safer, which opens the door to systems programming and games. JavaScript and TypeScript came with two years of focused web development after my bachelor's degree. I pick up new frameworks and libraries quickly. PHP is the newest addition: I'm exploring it at the moment.</title>
 
 <style>
   :root { --ink:#1b1b1b; --muted:#6b6b6b; --dim:#9a9a9a; --rule:#cfcfcf; --accent:#b5561a; --link:#3d59a1; }
@@ -26,14 +26,18 @@
   }
 </style>
 <g class="fade d1">
-<text x="48" y="22" font-size="12" letter-spacing="4" class="mono accent ">OPENCODE-HYPERFLOW</text>
+<text x="48" y="22" font-size="12" letter-spacing="4" class="mono accent ">PROGRAMMING LANGUAGES</text>
 <line x1="48" y1="34" x2="952" y2="34" class="rule"/>
-<text x="48.0" y="60" font-size="14.5" class="mono ink">An <tspan class="accent" font-weight="700">OpenCode</tspan> plugin that runs development from product spec to release as a state machine with</text>
-<text x="48.0" y="83" font-size="14.5" class="mono ink">quality gates. The LLM orchestrates while deterministic TypeScript tools do the work: planning waits</text>
-<text x="48.0" y="106" font-size="14.5" class="mono ink">until every open question is resolved, implementation is test-first, and shipping requires lint,</text>
-<text x="48.0" y="129" font-size="14.5" class="mono ink">tests, coverage, security scanning and fuzzing. It won't install, delete, commit or deploy anything</text>
-<text x="48.0" y="152" font-size="14.5" class="mono ink">without your approval.</text>
-<text x="48.0" y="187" font-size="14.5" class="mono ink"><tspan font-weight="700">Status:</tspan> v0.1.0 MVP: 11 agents, 21 commands, 16 skills and 37 tools, with 113 tests passing. <tspan font-weight="700">License:</tspan></text>
-<text x="48.0" y="210" font-size="14.5" class="mono ink">MIT.</text>
+<text x="48" y="60" font-size="14.5" class="mono accent ">▸</text>
+<text x="74.2" y="60" font-size="14.5" class="mono ink"><tspan font-weight="700">Python</tspan> is the language I know best. I've used it professionally, and it's the home of my favorite</text>
+<text x="74.2" y="83" font-size="14.5" class="mono ink">area: machine learning.</text>
+<text x="48" y="112" font-size="14.5" class="mono accent ">▸</text>
+<text x="74.2" y="112" font-size="14.5" class="mono ink"><tspan font-weight="700">Rust</tspan> is the one that excites me most right now. It's as fast as C, and its borrow checker makes</text>
+<text x="74.2" y="135" font-size="14.5" class="mono ink">code safer, which opens the door to systems programming and games.</text>
+<text x="48" y="164" font-size="14.5" class="mono accent ">▸</text>
+<text x="74.2" y="164" font-size="14.5" class="mono ink"><tspan font-weight="700">JavaScript</tspan><tspan font-weight="700"> </tspan><tspan font-weight="700">and</tspan><tspan font-weight="700"> </tspan><tspan font-weight="700">TypeScript</tspan> came with two years of focused web development after my bachelor's</text>
+<text x="74.2" y="187" font-size="14.5" class="mono ink">degree. I pick up new frameworks and libraries quickly.</text>
+<text x="48" y="216" font-size="14.5" class="mono accent ">▸</text>
+<text x="74.2" y="216" font-size="14.5" class="mono ink"><tspan font-weight="700">PHP</tspan> is the newest addition: I'm exploring it at the moment.</text>
 </g>
 </svg>
