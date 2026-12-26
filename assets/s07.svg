@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 72" role="img" aria-labelledby="t">
-<title id="t">Section 07: telemetry</title>
+<title id="t">Section 07: contact</title>
 
 <style>
   :root { --ink:#1b1b1b; --muted:#6b6b6b; --dim:#9a9a9a; --rule:#cfcfcf; --accent:#b5561a; --link:#3d59a1; }
@@ -26,6 +26,6 @@
   }
 </style>
 <text x="48" y="40" font-size="13" letter-spacing="2" class="mono accent fade d1">07</text>
-<text x="80" y="40" font-size="13" letter-spacing="4" class="mono ink fade d1">— TELEMETRY</text>
+<text x="80" y="40" font-size="13" letter-spacing="4" class="mono ink fade d1">— CONTACT</text>
 <line x1="48" y1="56" x2="952" y2="56" class="rule draw"/>
 </svg>

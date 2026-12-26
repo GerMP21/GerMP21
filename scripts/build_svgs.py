@@ -89,11 +89,10 @@ SECTIONS = [
     ("01", "whoami"),
     ("02", "projects"),
     ("03", "how i work"),
-    ("04", "coming soon"),
-    ("05", "stack"),
-    ("06", "setup"),
-    ("07", "telemetry"),
-    ("08", "contact"),
+    ("04", "stack"),
+    ("05", "setup"),
+    ("06", "telemetry"),
+    ("07", "contact"),
 ]
 
 
@@ -466,7 +465,7 @@ def build():
 def main():
     OUT.mkdir(exist_ok=True)
     files, readme = build()
-    for old in OUT.glob("card-*.svg"):      # drop cards that no longer exist
+    for old in [*OUT.glob("card-*.svg"), *OUT.glob("s[0-9]*.svg")]:   # drop cards and section headers that no longer exist
         if old.name not in files:
             old.unlink()
     for name, content in files.items():

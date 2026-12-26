@@ -19,6 +19,7 @@ These days I build LLM-integrated solutions and AI automation, audio plugins for
 ## 02 projects
 - **[Interpres-Glossa](https://github.com/GerMP21/Interpres-Glossa)** (Rust, GTK4, MIT or Apache 2.0): a protocol tool for technicians on Linux laptops and phones. It talks to I2C, SPI, UART, GPIO, CAN, Modbus, Bluetooth LE and network devices through ordinary USB adapters and the kernel's own drivers, and records every session for a client report. A daemon owns the hardware and enforces the safety rules: CAN only listens, Modbus never writes, and nothing is written unless it can be recorded first. Early stage: tested on simulated devices and in virtual machines, not yet on real hardware.
 - **[Omnisnap](https://github.com/GerMP21/Omnisnap)** (Go, AGPL v3): shows which elements render differently in every browser engine your users run, with one command and the browsers already installed. It compares element geometry instead of pixels, reports each difference at the element where it starts, and writes a self-contained report; it also runs as a GitHub Action and from npm or PyPI. Release candidate v0.1.0-rc.5.
+- **[Opencode-Hyperflow](https://github.com/GerMP21/Opencode-Hyperflow)** (TypeScript, MIT): an OpenCode plugin that runs development from product spec to release as a state machine with quality gates. The LLM orchestrates while deterministic TypeScript tools do the work: a PRD becomes atomic specs, an approved plan and a task graph, implementation is test-first, and every destructive step waits for your approval. Final testing, release pending.
 - **[Corrosion](https://github.com/GerMP21/Corrosion-VST)** (Rust, VST3 + CLAP): an industrial physical-modeling instrument. Bowed, struck, scraped and blown pipes, plates, chains and cables, followed by drive, body, space and a diode clipper.
 - **[DGI RUC proxy](https://github.com/GerMP21/DGI-WS_PersonaGetActEmpresarial-Proxy-Client)** (Node.js, Express): a JSON REST API for Uruguay's DGI taxpayer (RUC) web service. It handles the SOAP envelopes, WS-Security signing and XML-in-CDATA parsing behind bearer-token authentication.
 - **[mysql-split-import](https://github.com/GerMP21/mysql-split-import)** (Python): imports multi-gigabyte mysqldump files in resumable, per-table transactions, so a dropped connection costs one part instead of the whole night. Standard library only.
@@ -36,13 +37,7 @@ Working this way is also what makes AI coding agents useful to me. I use [Claude
 
 It's the same habit behind my audio plugins, where every design document starts with a single sentence. If you'd like to contribute to one of my projects, the specs are the best place to start.
 
-## 04 coming soon
-### Opencode-Hyperflow
-An [OpenCode](https://opencode.ai/) plugin that runs development from product spec to release as a state machine with quality gates. The LLM orchestrates while deterministic TypeScript tools do the work: planning waits until every open question is resolved, implementation is test-first, and shipping requires lint, tests, coverage, security scanning and fuzzing. It won't install, delete, commit or deploy anything without your approval.
-
-**Status:** v0.1.0 MVP: 11 agents, 21 commands, 16 skills and 37 tools, with 113 tests passing. **License:** MIT.
-
-## 05 stack
+## 04 stack
 {{stack}}
 
 ### Programming languages
@@ -97,17 +92,17 @@ These are at the concept stage: each has a PRD and a DSP spec, and each has to p
 - **Sideband**: a ring modulator whose carrier follows the note you play. Ratio sets the carrier relative to that note: at simple ratios the sidebands land on just intervals, so a single note becomes a power chord or a triad; at 1 it's an octave fuzz; off the grid it's a bell. Density morphs the carrier from a sine to an impulse train, ending in a sample-rate crusher that tracks the note. Purity moves it between harmonizer and clangorous ring mod. Out of the box it's an octave fuzz.
 - **Undertow**: an envelope-driven phaser and resonant filter on one modulation bus, with bipolar depth, so the filter can sweep up while the phaser sweeps down from the same note. Its flagship routing, Vortex, puts the phaser inside the filter's resonance loop, giving one filter several moving resonant peaks.
 
-## 06 setup
+## 05 setup
 {{setup}}
 
 **CachyOS** on a **ThinkPad T480**, fully encrypted (LUKS), running the scrollable-tiling Wayland compositor **[niri](https://github.com/niri-wm/niri)** with the [Noctalia](https://docs.noctalia.dev) shell, keyboard-driven with vim-style keys. Configs and setup scripts are in my [dotfiles](https://github.com/GerMP21/dotfiles).
 
 Linux is my main development environment, and I'm at home on the command line with tools like `tar`, `rsync`, `grep`, `sed`, `gawk`, `xargs`, `parallel` and `screen`. I use Neovim for its speed and extensibility, and Docker to run services and keep environments reproducible.
 
-## 07 telemetry
+## 06 telemetry
 {{telemetry}}
 
-## 08 contact
+## 07 contact
 Have a project that needs another developer? Feel free to reach out.
 
 {{contact-links}}

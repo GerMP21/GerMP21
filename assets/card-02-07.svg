@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 72" role="img" aria-labelledby="t">
-<title id="t">Section 08: contact</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 70" role="img" aria-labelledby="t">
+<title id="t">dotfiles (Shell): my CachyOS + niri desktop, with scripts that install, link, set up and verify the whole system.</title>
 
 <style>
   :root { --ink:#1b1b1b; --muted:#6b6b6b; --dim:#9a9a9a; --rule:#cfcfcf; --accent:#b5561a; --link:#3d59a1; }
@@ -25,7 +25,9 @@
     .blink { animation: none; }
   }
 </style>
-<text x="48" y="40" font-size="13" letter-spacing="2" class="mono accent fade d1">08</text>
-<text x="80" y="40" font-size="13" letter-spacing="4" class="mono ink fade d1">— CONTACT</text>
-<line x1="48" y1="56" x2="952" y2="56" class="rule draw"/>
+<g class="fade d1">
+<text x="48" y="22" font-size="14.5" class="mono accent ">▸</text>
+<text x="74.2" y="22" font-size="14.5" class="mono ink"><tspan class="link" font-weight="700">dotfiles</tspan> (Shell): my CachyOS + niri desktop, with scripts that install, link, set up and verify</text>
+<text x="74.2" y="45" font-size="14.5" class="mono ink">the whole system.</text>
+</g>
 </svg>
