@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 139" role="img" aria-labelledby="t">
-<title id="t">Omnisnap (Go, AGPL v3): shows which elements render differently in every browser engine your users run, with one command and the browsers already installed. It compares element geometry instead of pixels, reports each difference at the element where it starts, and writes a self-contained report; it also runs as a GitHub Action and from npm or PyPI. Release candidate v0.1.0-rc.5.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 162" role="img" aria-labelledby="t">
+<title id="t">pico-usb-io-board (C, CC0): its hardware. My fork of Noralf Trønnes's firmware that turns a Raspberry Pi Pico into a USB bridge that Linux's dln2 drivers already know, tailored for Interpres. It adds a second I2C bus up to 1 MHz, working SPI with up to four chips, four serial ports with an RS-485 build, GPIO that catches every edge, a 12-bit ADC that records continuously, 1-Wire, PWM and a 16-channel logic analyzer, with a kernel module of its own. Tested in an emulator, not yet on a real Pico.</title>
 
 <style>
   :root { --ink:#1b1b1b; --muted:#6b6b6b; --dim:#9a9a9a; --rule:#cfcfcf; --accent:#b5561a; --link:#3d59a1; }
@@ -26,11 +26,12 @@
   }
 </style>
 <g class="fade d1">
-<text x="48" y="22" font-size="14.5" class="mono accent ">▸</text>
-<text x="74.2" y="22" font-size="14.5" class="mono ink"><tspan class="link" font-weight="700">Omnisnap</tspan> (Go, AGPL v3): shows which elements render differently in every browser engine your</text>
-<text x="74.2" y="45" font-size="14.5" class="mono ink">users run, with one command and the browsers already installed. It compares element geometry</text>
-<text x="74.2" y="68" font-size="14.5" class="mono ink">instead of pixels, reports each difference at the element where it starts, and writes a</text>
-<text x="74.2" y="91" font-size="14.5" class="mono ink">self-contained report; it also runs as a GitHub Action and from npm or PyPI. Release candidate</text>
-<text x="74.2" y="114" font-size="14.5" class="mono ink">v0.1.0-rc.5.</text>
+<text x="74.187" y="22" font-size="14.5" class="mono accent ">↳</text>
+<text x="100.4" y="22" font-size="14.5" class="mono ink"><tspan class="link" font-weight="700">pico-usb-io-board</tspan> (C, CC0): its hardware. My fork of Noralf Trønnes's firmware that turns a</text>
+<text x="100.4" y="45" font-size="14.5" class="mono ink">Raspberry Pi Pico into a USB bridge that Linux's dln2 drivers already know, tailored for</text>
+<text x="100.4" y="68" font-size="14.5" class="mono ink">Interpres. It adds a second I2C bus up to 1 MHz, working SPI with up to four chips, four</text>
+<text x="100.4" y="91" font-size="14.5" class="mono ink">serial ports with an RS-485 build, GPIO that catches every edge, a 12-bit ADC that records</text>
+<text x="100.4" y="114" font-size="14.5" class="mono ink">continuously, 1-Wire, PWM and a 16-channel logic analyzer, with a kernel module of its own.</text>
+<text x="100.4" y="137" font-size="14.5" class="mono ink">Tested in an emulator, not yet on a real Pico.</text>
 </g>
 </svg>

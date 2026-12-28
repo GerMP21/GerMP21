@@ -269,15 +269,17 @@ def card(blocks, title, clickable=False):
             b += text(X0, y, escape(t.upper()), 11, "dim", spacing=3.5)
             y += 26
         else:
-            indent = 3 if kind == "li" else 0
+            indent = {"li": 3, "sub": 6}.get(kind, 0)
             for j, line in enumerate(wrap(segments(t), WRAP, indent)):
                 if kind == "li" and j == 0:
                     b += text(X0, y, "▸", BODY, "accent")
+                if kind == "sub" and j == 0:     # an addendum to the item above
+                    b += text(X0 + 3 * BODY * CHAR_W, y, "↳", BODY, "accent")
                 x = X0 + indent * BODY * CHAR_W
                 b += (f'<text x="{x:.1f}" y="{y}" font-size="{BODY}" class="mono ink">'
                       f"{tspans(line, clickable)}</text>\n")
                 y += LINE
-            y += 6 if kind == "li" else 12
+            y += 6 if kind in ("li", "sub") else 12
         first = False
     height = y - 4
     return svg(1000, height, title, f'<g class="fade d1">\n{b}</g>\n')
@@ -312,7 +314,8 @@ def parse(md):
             if s.startswith("#### "):
                 flush_para(); blocks.append(("h4", s[5:])); continue
             if s.startswith("- "):
-                flush_para(); blocks.append(("li", s[2:])); continue
+                kind = "sub" if line.startswith((" ", "\t")) else "li"   # indented: an addendum
+                flush_para(); blocks.append((kind, s[2:])); continue
             para.append(s)
         flush_card()
         sections.append((num, name.strip(), items))
@@ -386,12 +389,15 @@ def as_markdown(blocks):
             out.append(f"**{t}**")
         elif kind == "li":
             out.append(f"- {t}")
+        elif kind == "sub":
+            out.append(f"  - {t}")
         else:
             out.append(t)
     # keep consecutive bullets in one list
     md = ""
     for i, line in enumerate(out):
-        sep = "\n" if i and line.startswith("- ") and out[i - 1].startswith("- ") else "\n\n"
+        bullet = lambda s: s.lstrip().startswith("- ")
+        sep = "\n" if i and bullet(line) and bullet(out[i - 1]) else "\n\n"
         md += (sep if i else "") + line
     return md
 
