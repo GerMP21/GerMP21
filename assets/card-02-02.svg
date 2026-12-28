@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 162" role="img" aria-labelledby="t">
-<title id="t">pico-usb-io-board (C, CC0): its hardware. My fork of Noralf Trønnes's firmware that turns a Raspberry Pi Pico into a USB bridge that Linux's dln2 drivers already know, tailored for Interpres. It adds a second I2C bus up to 1 MHz, working SPI with up to four chips, four serial ports with an RS-485 build, GPIO that catches every edge, a 12-bit ADC that records continuously, 1-Wire, PWM and a 16-channel logic analyzer, with a kernel module of its own. Tested in an emulator, not yet on a real Pico.</title>
+<title id="t">pico-io-bridge (C, CC0): its hardware. My fork of Noralf Trønnes's firmware that turns a Raspberry Pi Pico into a USB bridge that Linux's dln2 drivers already know, tailored for Interpres. It adds a second I2C bus up to 1 MHz, working SPI with up to four chips, four serial ports with an RS-485 build, GPIO that catches every edge, a 12-bit ADC that records continuously, 1-Wire, PWM and a 16-channel logic analyzer, with a kernel module of its own. Tested in an emulator, not yet on a real Pico.</title>
 
 <style>
   :root { --ink:#1b1b1b; --muted:#6b6b6b; --dim:#9a9a9a; --rule:#cfcfcf; --accent:#b5561a; --link:#3d59a1; }
@@ -27,7 +27,7 @@
 </style>
 <g class="fade d1">
 <text x="74.187" y="22" font-size="14.5" class="mono accent ">↳</text>
-<text x="100.4" y="22" font-size="14.5" class="mono ink"><tspan class="link" font-weight="700">pico-usb-io-board</tspan> (C, CC0): its hardware. My fork of Noralf Trønnes's firmware that turns a</text>
+<text x="100.4" y="22" font-size="14.5" class="mono ink"><tspan class="link" font-weight="700">pico-io-bridge</tspan> (C, CC0): its hardware. My fork of Noralf Trønnes's firmware that turns a</text>
 <text x="100.4" y="45" font-size="14.5" class="mono ink">Raspberry Pi Pico into a USB bridge that Linux's dln2 drivers already know, tailored for</text>
 <text x="100.4" y="68" font-size="14.5" class="mono ink">Interpres. It adds a second I2C bus up to 1 MHz, working SPI with up to four chips, four</text>
 <text x="100.4" y="91" font-size="14.5" class="mono ink">serial ports with an RS-485 build, GPIO that catches every edge, a 12-bit ADC that records</text>
